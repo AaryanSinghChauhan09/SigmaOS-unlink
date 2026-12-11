@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-unlink"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "unlink(1)-compatible filesystem operation"
+upstream = []
+
+[contract]
+provides = ["unlink"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "unlink integration tests green"
+next_milestone = "Maintained"
