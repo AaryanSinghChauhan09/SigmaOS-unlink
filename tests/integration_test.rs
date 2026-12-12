@@ -1,4 +1,3 @@
-use pretty_assertions::assert_eq;
 use sigmaos_unlink::unlink;
 use std::fs;
 
