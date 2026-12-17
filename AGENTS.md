@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - unlink(1)-compatible filesystem operation
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-unlink-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
