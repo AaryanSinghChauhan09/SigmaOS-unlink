@@ -1,6 +1,6 @@
 ---
 name: sigmaos-unlink-maintenance
-description: Maintain SigmaOS-unlink (system): unlink(1)-compatible filesystem operation
+description: "Maintain SigmaOS-unlink (system): unlink(1)-compatible filesystem operation"
 ---
 
 # SigmaOS-unlink Maintenance & Parity Skill
