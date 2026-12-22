@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  unlink
+- Provides:  `unlink`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
