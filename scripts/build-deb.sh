@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: unlink(1)-compatible filesystem operation
- unlink(1)-compatible filesystem operation
+ SigmaOS component: unlink(1)-compatible filesystem operation
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
